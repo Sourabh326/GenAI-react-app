@@ -39,6 +39,26 @@ Instead, it will copy all the configuration files and the transitive dependencie
 
 You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
+## GitHub Pages Deployment
+
+1. Install the new dependency:
+
+```bash
+npm install
+```
+
+2. Deploy manually once:
+
+```bash
+npm run deploy
+```
+
+3. After this, GitHub Actions will deploy automatically on pushes to `main`.
+
+Your app will be published from the `gh-pages` branch and served by GitHub Pages.
+
+> This project uses `homepage: "."` so Create React App builds with relative asset paths for GitHub Pages.
+
 ## Learn More
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
